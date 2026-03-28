@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+:root {
+    --mainColor: #65DAFF;
+    --subColor: #70FFCB;
+    --BGcolor: #222222;
+    --fontColor: #ffffff;
+    --textcolr: #4e4e4e;
+    --colol: rgb(0, 170, 255);
+    --blackcolor: rgb(0, 0, 0);
+    --shadowContainer: rgba(0, 0, 0, 0.7);
+}
+
+
+.nav-menu {
+    position: fixed;
+    background-color: var(--BGcolor);
+    width: 100%;
+    height: 80px;
+    line-height: 80px;
+    z-index: 100;
+    box-shadow: 0 5 20px rgba(0, 0, 0, 0.721);
+}
+
+.header {
+
+    color: var(--fontColor);
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.nav-item {
+    color: var(--fontColor);
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-left: 10px;
+    transition: 0.3s;
+
+}
+
+.nav-item:hover {
+    color: var(--mainColor);
+    text-shadow: 1px 1px 5px var(--mainColor);
+}
+
+
+.img1 {
+    background-image: url(img/apex.jpg);
+    height: 100px;
+    width: 200px;
+}
+
+.navigation {
+    float: right;
+
+}
+
+.cotainer {
+    max-width: 700px;
+    margin: auto;
+}
+
+
+
+
+.site-header {
+    background-image: url(folder/img/apex-legends-pathfinder-robot-emoticons-saluting-futuristic.jpg);
+    height: 100vh;
+    position: relative;
+}
+
+
+.header-button {
+    display: inline-block;
+
+    background: linear-gradient(45deg, var(--mainColor), var(--subColor));
+    text-decoration: none;
+    font-size: 18px;
+    color: var(--fontColor);
+    padding: 20px 40px 20px 40px;
+    transition: 0.5;
+}
+
+.header-button:hover {
+    transform: scale(1.2);
+}
+
+.header-title {
+    font-size: 100px;
+    font-weight: 900;
+    color: var(--textcolr);
+    margin-bottom: 50px;
+}
+
+.header-subtitle {
+    font-size: 50px;
+    font-weight: 400;
+    color: var(--textcolr);
+    margin-bottom: 50px;
+}
+
+.header-content {
+    position: absolute;
+    top: 50%;
+    margin-left: 30px;
+    transform: translate(0, -50%);
+
+
+}
+
+.abaut-us-card {
+    display: inline-block;
+    width: 24%;
+    vertical-align: top;
+    text-align: center;
+    margin-top: 50px;
+
+}
+
+.abaut-us {
+    background-color: var(--BGcolor);
+    margin: auto;
+}
+
+.abaut-us-card-title {
+    color: var(--mainColor);
+
+}
+
+.container {
+    width: 800px;
+    margin: auto;
+    background-color: var(--BGcolor);
+
+
+}
+
+.abaut-us-card-img {
+    height: 130px;
+    margin-bottom: 25px;
+}
+
+.game-card {
+    height: 350px;
+    vertical-align: top;
+}
+
+.img1 {
+    background-image: url('./folder/img/csgo.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    width: 49%;
+    height: 100%;
+    vertical-align: top;
+}
+
+.game-card-contant {
+    width: 49%;
+    display: inline-block;
+    vertical-align: top;
+    text-align: left;
+    padding: 0px 15px 0px 15px;
+
+
+}
+
+.game-title {
+    color: var(--subColor);
+    margin: 25PX;
+    font-size: 25px;
+}
+
+.game-text {
+    color: var(--fontColor);
+    font-size: 20px;
+    line-height: 35px;
+    font-weight: 300;
+
+}
+
+.game-divaed {
+    width: 130px;
+
+    background-color: var(--subColor);
+    border: none;
+    height: 3px;
+    margin: 10px 0px 10px 0px;
+}
+
+.img2 {
+    background-image: url('./folder/img/dota2.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    width: 49%;
+    height: 100%;
+    vertical-align: top;
+
+}
+
+.img3 {
+    background-image: url('./folder/img/apex.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    width: 49%;
+    height: 100%;
+    vertical-align: top;
+
+}
+
+h2 {
+    text-align: center;
+    color: var(--mainColor);
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+.games {
+    margin-top: 30px;
+}
+
+body {
+    background-color: var(--BGcolor);
+}
+
+.games-container {
+    box-shadow: var(--shadowContainer) 0px 10px 30px;
+}
+
+.see-all {
+    text-align: center;
+    color: var(--fontColor);
+}
+
+.contact-btn {
+
+    padding: 50px;
+    background-color: var(--mainColor);
+}
+
+.button-texs {
+    color: var(--fontColor);
+    font-size: 50px;
+    display: inline-block;
+    margin: 0px 20px 0px 30px;
+
+}
+
+.contack-link {
+    background-color: var(--blackcolor);
+    color: var(--fontColor);
+    padding: 10px 20px 10px 20px;
+    text-decoration: none;
+}
+
+.contact-container {
+    box-shadow: var(--shadowContainer) 0px 10px 30px;
+
+}
